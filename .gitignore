@@ -1,0 +1,39 @@
+# --- 1. 機密情報・ローカル設定 ---
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+*.pem
+*.key
+credentials.json
+
+# --- 2. Eclipse 設定ファイル（メンバー間の競合防止） ---
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.loadpath
+.recommenders
+.project
+.classpath
+
+# --- 3. ビルド成果物（Java / Maven / Gradle） ---
+target/
+build/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# --- 4. ログ・OS固有ファイル ---
+*.log
+logs/
+.DS_Store
+Thumbs.db
