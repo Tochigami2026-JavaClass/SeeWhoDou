@@ -2,14 +2,14 @@
 
 シフト管理Webアプリ
 
-#　使用技術
+# 使用技術
 - Java
 - Spring Boot
 - PostgresSQL
 - Thymeleaf
 - TypeScript(暫定)
 
-##　ドキュメント一覧
+## ドキュメント一覧
 - [要件定義書](https://docs.google.com/spreadsheets/d/1xU3YKhHouLLvVBAafveNe682HWrTzcBwkcfNYEAlBIA/edit?usp=sharing)
 - [基本設計書](./docs/basic_design.md)
 - [詳細設計書](./docs/detail_design.md)
@@ -36,9 +36,9 @@
 - 仕様を変更したら、各ファイル末尾の **改訂履歴（日付・変更内容・理由・PR番号）** を1行足す。
 - 見た目の確認は GitHub の **Preview** タブを使う。
 
-##書き方の例
+## 書き方の例
 
-#更新
+# 更新
 
 更新日：2026-12-26 ／ 状態：プロトタイプ後に確定
 
@@ -50,7 +50,7 @@
 例１：| SCR-001 | ログイン | `/login` | 全員 |    
 例２：| SCR-002 | シフト一覧 | `/shifts` | 店長・スタッフ |
 
-#画面遷移
+# 画面遷移
 flowchart LR
   SCR001[SCR-001 ログイン] -->|認証成功| SCR002[SCR-002 シフト一覧]
 
