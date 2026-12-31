@@ -56,7 +56,7 @@ flowchart LR
 
 
 ### 3. Git / PR の基本ルール
-- **`main` ブランチへの直接プッシュは禁止。**
+- **`main` `develop` ブランチへの直接プッシュは禁止。**
 - 必ず作業用ブランチを切ってから編集する。
   - ドキュメント用：`docs/ファイル名や内容`（例：`docs/add-basic-design`）
   - 実装用：`feat/機能名`（例：`feat/login`）
